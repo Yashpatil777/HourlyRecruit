@@ -1,0 +1,72 @@
+/* Global base styles */
+body {
+  background: #f8fafc;
+  font-family: "Inter", sans-serif;
+  color: #1a1a1a;
+}
+
+/* Navbar */
+nav {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #3B82F6 !important;
+  border-color: #3B82F6 !important;
+}
+
+.btn-outline-primary {
+  border-color: #3B82F6 !important;
+  color: #3B82F6 !important;
+}
+
+.btn-outline-primary:hover {
+  background: #3B82F6 !important;
+  color: white !important;
+}
+
+/* Hero Section */
+h1 {
+  font-weight: 700;
+}
+
+.hero-img {
+  max-width: 80%;
+}
+
+/* How It Works Cards */
+.how-card {
+  background: #acbccf;
+  border-radius: 10px;
+  padding: 20px;
+  font-size: 15px;
+  font-weight: 500;
+  border: 1px solid #dbeafe;
+  transition: all 0.3s ease;
+}
+
+.how-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Section Titles */
+.section-title {
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+/* Checklist items */
+.check-item {
+  font-size: 16px;
+  padding: 5px 0;
+}
+
+/* Footer CTA */
+.footer-cta {
+  background: #f1f5f9;
+  padding: 40px 0;
+  border-top: 1px solid #e2e8f0;
+}
